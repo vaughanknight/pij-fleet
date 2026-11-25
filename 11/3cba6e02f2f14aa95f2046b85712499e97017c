@@ -1,0 +1,25 @@
+crates/daemon/src/compaction_wake.rs
+  s_b6b7ff0b9ada5d::t_c420a6d5ffe7ba 19-22,33-37,192-194,225-248,250
+docs/how/pij-rs-api.md
+  s_b6b7ff0b9ada5d::t_2523b1d48366db 2897,2902
+docs/plans/258-compaction-holds-nothing/plan.md
+  s_b6b7ff0b9ada5d::t_5c8a24b0701836 1-35
+crates/daemon/src/compaction_wake_tests.rs
+  s_b6b7ff0b9ada5d::t_c0d16830a43bf2 274-344
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "113cba6e02f2f14aa95f2046b85712499e97017c",
+  "prompts": {},
+  "sessions": {
+    "s_b6b7ff0b9ada5d": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "07599989-f58a-41cc-a6de-8c6b79daea4c",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "Vaughan Knight <vaughan@vaughanknight.com>"
+    }
+  }
+}
