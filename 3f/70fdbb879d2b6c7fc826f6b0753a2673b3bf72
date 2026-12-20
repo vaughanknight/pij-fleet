@@ -1,0 +1,116 @@
+crates/daemon/tests/governance_u3.rs
+  s_7eb88b9d53b1f9::t_2e04594dbcdfc2 113-119,147-151
+  s_7eb88b9d53b1f9::t_89a283dcfe2e41 144
+  s_7eb88b9d53b1f9::t_43db37bc10799a 11,92-112,120-127,129-143,145-146,152-158,160
+  s_7eb88b9d53b1f9::t_fb74fe8dc1cfaa 14,161
+  s_7eb88b9d53b1f9::t_90f884d13d7bf7 12-13,15-91
+  s_7eb88b9d53b1f9::t_86335a1d8f769d 128,159,162-175
+crates/daemon/src/http/governance.rs
+  s_7eb88b9d53b1f9::t_a7cebecd0be926 469
+  s_7eb88b9d53b1f9::t_73f8e8424c80f9 764-779,828-830
+  s_7eb88b9d53b1f9::t_f14ecfdd43eb3b 1709-1717,1756,1760-1764,1766-1771
+  s_7eb88b9d53b1f9::t_681d3a0bbbc7ac 819-823
+  s_7eb88b9d53b1f9::t_89a41a2e2bc3c7 656-661
+  s_7eb88b9d53b1f9::t_6486c77e8c73c5 640-650
+  s_7eb88b9d53b1f9::t_d828e643282d47 757-761
+  s_7eb88b9d53b1f9::t_66de9eab8faa22 363-374
+  s_7eb88b9d53b1f9::t_73cc624a29b1f6 970-980
+  s_7eb88b9d53b1f9::t_a7e2bdc6ea0a87 889-891
+  s_7eb88b9d53b1f9::t_cd0ce3e3b5ee40 926-969,981-1008,1010-1018,1021-1022
+  s_adb64c12af017e::t_a7f79bddf47ea2 1009,1019-1020
+crates/daemon/src/http/claims.rs
+  s_7eb88b9d53b1f9::t_27200eb09564f4 181,186-190,491,498-502,1044-1056,1066
+  s_7eb88b9d53b1f9::t_b8bf1d6162b71a 271-290,293-294
+  s_7eb88b9d53b1f9::t_b2f50602e044d2 291-292,1057-1065,1067
+crates/store/src/community.rs
+  s_7eb88b9d53b1f9::t_415c6db116ddc4 516,532-545
+crates/store/src/governance.rs
+  s_7eb88b9d53b1f9::t_f9a6c5c38862dc 206,208-222
+  s_7eb88b9d53b1f9::t_848d9faa5fe46a 40-42,105-205
+  s_7eb88b9d53b1f9::t_291c591f6ea03c 207
+crates/store/migrations/0055_project_renames.sql
+  s_7eb88b9d53b1f9::t_7de5fe6c247e26 1-11,58
+  s_7eb88b9d53b1f9::t_e2e21c8ed9292a 12-15,18,21,24,27,30,33,36,39,42,45,48,51,54,57
+  s_7eb88b9d53b1f9::t_be13267227f34c 16-17,19-20,22-23,25-26,28-29,31-32,34-35,37-38,40-41,43-44,46-47,49-50,52-53,55-56
+crates/daemon/src/community/directory.rs
+  s_7eb88b9d53b1f9::t_923521c715fe91 269,275,296,322,332,334,348-354
+  s_7eb88b9d53b1f9::t_f8845412ebf825 357-361,363-364
+  s_7eb88b9d53b1f9::t_28fcad95511241 362
+  s_7eb88b9d53b1f9::t_5e0da2bd2005f7 355,1114-1116,1119-1147,2947-2960,2965,2981
+  s_7eb88b9d53b1f9::t_456dcecab1b7f0 1149,2006,2014-2022,2290-2294,2490-2497,2890-2917
+  s_7eb88b9d53b1f9::t_c8de4643957e98 1469-1482,1492-1494
+  s_adb64c12af017e::t_78fb285840f9fa 356,1148
+crates/daemon/src/http/requests.rs
+  s_7eb88b9d53b1f9::t_c92adedbb5b6d7 147-152,154,167,172-188
+  s_7eb88b9d53b1f9::t_69419d1a2c8e64 189-197
+crates/store/src/migrate.rs
+  s_7eb88b9d53b1f9::t_7de5fe6c247e26 34
+crates/store/tests/governance.rs
+  s_7eb88b9d53b1f9::t_d1908810f6597d 132-166,176-200,205-245
+  s_7eb88b9d53b1f9::t_000204719debd2 201-204
+  s_7eb88b9d53b1f9::t_c92a92637e1e71 131,383-396,398-418,430-434,437-440,442-443
+  s_7eb88b9d53b1f9::t_8f00b0f308f323 347-349
+  s_7eb88b9d53b1f9::t_c46896c6645729 336-346,350-368,370-382
+  s_7eb88b9d53b1f9::t_d2cbebfaf0d254 167-175
+  s_7eb88b9d53b1f9::t_85442c54ea35b8 278-294
+  s_7eb88b9d53b1f9::t_f4ff88ce4cf22b 419-429
+  s_7eb88b9d53b1f9::t_e1f48c2cea26a2 295-335
+  s_7eb88b9d53b1f9::t_9271d909b130c0 246-277
+  s_7eb88b9d53b1f9::t_291b34006a4da0 369,397,435-436,441
+crates/core/src/projects.rs
+  s_7eb88b9d53b1f9::t_a7cebecd0be926 12,18
+crates/daemon/src/http/output.rs
+  s_7eb88b9d53b1f9::t_9348a3c3ec953c 296-298,300,315-318,623-636
+  s_7eb88b9d53b1f9::t_f839a180d65cf1 637-638
+crates/daemon/src/community/writer.rs
+  s_7eb88b9d53b1f9::t_acfc61eb7a22e2 124-132,144,152,267
+  s_7eb88b9d53b1f9::t_c153d00b3ee06a 123
+crates/daemon/tests/directory_http.rs
+  s_7eb88b9d53b1f9::t_8c2a66a06561b6 1289-1298,1306-1326,1335-1337
+  s_7eb88b9d53b1f9::t_41ea9d0c337f2f 1327-1330,1332-1333
+  s_7eb88b9d53b1f9::t_82d96e202d6393 1224-1234,1245-1288,1377
+  s_7eb88b9d53b1f9::t_e40060230322c2 1334
+  s_7eb88b9d53b1f9::t_07fd769c199d80 1338-1367,1371,1374
+  s_7eb88b9d53b1f9::t_e7f936f6ce6dbe 1235-1244
+  s_7eb88b9d53b1f9::t_1375be1412bd81 1299-1305
+  s_7eb88b9d53b1f9::t_12716d8ac39ec4 1331,1368-1370,1372-1373,1375-1376,1378-1379,6284,6353
+crates/daemon/src/http/role_send.rs
+  s_7eb88b9d53b1f9::t_0eb3f775f479c2 172,185-191,220-223
+  s_7eb88b9d53b1f9::t_575d21dbad4ae1 135-148
+crates/store/src/role_requests.rs
+  s_7eb88b9d53b1f9::t_a9a9890991b35e 1271,1290,1298,1310,1319,1325-1339
+  s_7eb88b9d53b1f9::t_ce14f9f257442f 551-552,554-565
+  s_7eb88b9d53b1f9::t_93f7e8b5132ecd 553
+crates/daemon/src/http/directory.rs
+  s_7eb88b9d53b1f9::t_7139d748d2d9f3 1349,1354-1377
+  s_7eb88b9d53b1f9::t_4cadb89c36aa17 2885-2890,2895-2901
+  s_7eb88b9d53b1f9::t_ed35a4739af224 2891,2893-2894
+  s_7eb88b9d53b1f9::t_1a62b6d56c55aa 2892
+  s_7eb88b9d53b1f9::t_10e9411122e257 1378,1384-1386,2817,2902-2910
+crates/daemon/src/delivery/role_send.rs
+  s_7eb88b9d53b1f9::t_90a8de8a32233f 234-247
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "3f70fdbb879d2b6c7fc826f6b0753a2673b3bf72",
+  "prompts": {},
+  "sessions": {
+    "s_7eb88b9d53b1f9": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "ee9b231d-7d9f-42b4-9a80-47aebea88d81",
+        "model": "auto"
+      },
+      "human_author": "Vaughan Knight <vaughan@vaughanknight.com>"
+    },
+    "s_adb64c12af017e": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "67693015-aef8-48f9-8272-32960dc0a1fb",
+        "model": "unknown"
+      },
+      "human_author": "Vaughan Knight <vaughan@vaughanknight.com>"
+    }
+  }
+}
