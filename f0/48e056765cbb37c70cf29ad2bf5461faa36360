@@ -1,0 +1,38 @@
+crates/daemon/src/http/output.rs
+  s_7eb88b9d53b1f9::t_43a5b85c250df3 138-145,237-250
+  s_7eb88b9d53b1f9::t_27809290601d17 251-252,348
+crates/daemon/tests/governance_u3.rs
+  s_7eb88b9d53b1f9::t_7ce54bbd3f8f8f 184,193
+  s_7eb88b9d53b1f9::t_49a384f8cf37f4 176-183,185-192,194-226,228,233,249,265-266,268,270,283
+  s_7eb88b9d53b1f9::t_a9ca6cb5076e7e 227,229-232,234-248,250-264,267,269,271-282
+crates/daemon/src/community/directory.rs
+  s_7eb88b9d53b1f9::t_7d197eef778445 249-252,343-354,1287-1298
+  s_7eb88b9d53b1f9::t_4f36a2ab83ddfd 338
+  s_7eb88b9d53b1f9::t_88f9d0281ac96c 1299-1301
+crates/daemon/tests/directory_http.rs
+  s_7eb88b9d53b1f9::t_e4024fd48ad6b2 85,1493-1521,1618-1619,1624
+  s_7eb88b9d53b1f9::t_a4b8bbfcb9f970 62,78,80-81,84,1409-1426,1428-1440,1442-1451,1468-1477,1479-1492,1522-1530,1532-1560,1562,1564-1573,1582-1588,1590-1617,1627
+  s_7eb88b9d53b1f9::t_130dce82ad9a71 1452-1467,1574-1581
+  s_7eb88b9d53b1f9::t_4d3ba69311d2ac 58-61,63-77,79,82-83
+  s_7eb88b9d53b1f9::t_881c67907b2a22 86,1427,1441,1478,1531,1561,1563,1589,1620-1623,1625-1626,1628
+crates/daemon/src/http/governance.rs
+  s_7eb88b9d53b1f9::t_180cb5c9301208 375-409,818-819,825,827-829,1167,1188
+  s_7eb88b9d53b1f9::t_f98750ee03158a 1019-1029,1037,1041,1045-1047
+  s_7eb88b9d53b1f9::t_47633d58dbc191 820-824,831-835
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "f048e056765cbb37c70cf29ad2bf5461faa36360",
+  "prompts": {},
+  "sessions": {
+    "s_7eb88b9d53b1f9": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "ee9b231d-7d9f-42b4-9a80-47aebea88d81",
+        "model": "auto"
+      },
+      "human_author": "Vaughan Knight <vaughan@vaughanknight.com>"
+    }
+  }
+}
