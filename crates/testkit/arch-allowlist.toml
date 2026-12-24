@@ -157,7 +157,8 @@ internal = [
 # connection can be closed (header read timeout); axum already depends on it.
 # `toml` parses the pairing file, <state-dir>/peers.toml (plan 164); sha2 also
 # fingerprints its keys and getrandom mints them.
-external = ["async-trait", "axum", "getrandom", "globset", "hostname", "hyper-util", "reqwest", "serde", "serde_json", "sha2", "sqlx@dev", "time", "tokio", "tokio-stream", "toml"]
+# `nix` enumerates macOS interfaces once for a wildcard-listener firewall probe.
+external = ["async-trait", "axum", "getrandom", "globset", "hostname", "hyper-util", "nix", "reqwest", "serde", "serde_json", "sha2", "sqlx@dev", "time", "tokio", "tokio-stream", "toml"]
 why = "Composition root #1: wires Arc<dyn Port> from config, serves HTTP, runs tick loops and job workers; cryptographic packet digests and standard fence matching support governance boundaries."
 
 [crates.pij-cli]

@@ -271,6 +271,10 @@
           "kind": null
         },
         {
+          "name": "nix",
+          "kind": null
+        },
+        {
           "name": "pij-core",
           "kind": null
         },
