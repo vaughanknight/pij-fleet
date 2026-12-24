@@ -1,0 +1,43 @@
+crates/testkit/tests/build_stamps.rs
+  s_eb57c5596473a1::t_7ae3dfaa70da10 117
+Cargo.lock
+  s_eb57c5596473a1::t_229c8ee9731efc 1067-1075,1103,1282
+crates/cli/src/main.rs
+  s_eb57c5596473a1::t_4044cdcb97b292 1110-1115,1444-1446,2475-2515,6750,6769-6781
+crates/daemon/Cargo.toml
+  s_eb57c5596473a1::t_6fd58b8df2c29d 54-57
+crates/daemon/src/firewall.rs
+  s_eb57c5596473a1::t_48be844729cf66 1-357
+crates/daemon/src/lib.rs
+  s_eb57c5596473a1::t_cf97d046939704 26,1468-1469
+docs/how/build.md
+  s_eb57c5596473a1::t_1b3c06fac1b71e 44-46,58-110
+docs/how/pij-federation.md
+  s_eb57c5596473a1::t_b87b74f1542db4 159-214
+harness/scripts/install-pij-rs.sh
+  s_eb57c5596473a1::t_a856cc43da1883 54-55,60-79
+harness/scripts/install-signing.test.ts
+  s_eb57c5596473a1::t_319f59f05ada86 1-114
+harness/scripts/release-build.test.ts
+  s_eb57c5596473a1::t_f40891959ca6d3 94-95
+justfile
+  s_eb57c5596473a1::t_3b064eb08ed7f5 81
+skills/pij/SKILL.md
+  s_eb57c5596473a1::t_e9d916f6a17b1e 77-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "16cb1d98b8623bf96f943aaddd1bdd660d64a18e",
+  "prompts": {},
+  "sessions": {
+    "s_eb57c5596473a1": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "f47228a7-0835-4682-9b56-c2058ddf39c5",
+        "model": "auto"
+      },
+      "human_author": "Vaughan Knight <vaughan@vaughanknight.com>"
+    }
+  }
+}
