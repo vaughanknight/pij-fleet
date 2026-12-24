@@ -1,0 +1,43 @@
+crates/cli/src/main.rs
+  s_eb57c5596473a1::t_e9d5ebf1363c0f 3588,3768,3771-3773,3778-3781,3785,3787-3789
+Cargo.toml
+  s_eb57c5596473a1::t_737200eeef6d43 88
+crates/daemon/Cargo.toml
+  s_eb57c5596473a1::t_737200eeef6d43 45
+crates/daemon/src/lib.rs
+  s_eb57c5596473a1::t_737200eeef6d43 1495
+  s_eb57c5596473a1::t_697443e9ca8140 1498,1500
+  s_eb57c5596473a1::t_5042527e0b6021 316-317,365-376,420,423-426,1484-1494,1496-1497,1499,1501-1502,1514,1543-1589,1610-1650
+crates/daemon/src/serve.rs
+  s_eb57c5596473a1::t_e30ba22a11debe 92,115,179
+  s_eb57c5596473a1::t_cab805f4e131e8 46,368
+  s_eb57c5596473a1::t_d790ea20abedd5 321,343-344,347-350,364-366
+  s_eb57c5596473a1::t_737200eeef6d43 22,91,100-103,127-147,328,330-333,346,369
+  s_eb57c5596473a1::t_47c761b71e8800 96-99
+  s_eb57c5596473a1::t_3639dfc9fe4922 322
+  s_eb57c5596473a1::t_64399efebc9a1b 323-327,329,334-342,345,352-353,355-360,362-363,367
+  s_eb57c5596473a1::t_967966046a10d2 13,21,26,45,49-50,52-53,58,62-63,69-70,72-82,123,126
+  s_eb57c5596473a1::t_8bccab65b3b9be 47-48,51,54-55,57
+  s_eb57c5596473a1::t_3cb2ae99719505 71,95
+  s_eb57c5596473a1::t_2944c33fe49394 104-114,351,361
+  s_eb57c5596473a1::t_db2030137129a4 354
+  s_eb57c5596473a1::t_e34aec274ac6c5 56
+Cargo.lock
+  s_eb57c5596473a1::t_8c522d6e50e893 1298
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "5faba986708c69d4fae2a37c16736256fb1a8c01",
+  "prompts": {},
+  "sessions": {
+    "s_eb57c5596473a1": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "f47228a7-0835-4682-9b56-c2058ddf39c5",
+        "model": "auto"
+      },
+      "human_author": "Vaughan Knight <vaughan@vaughanknight.com>"
+    }
+  }
+}
