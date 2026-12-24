@@ -1,0 +1,55 @@
+harness/scripts/install-pij-rs.sh
+  s_eb57c5596473a1::t_3f7c091e93108a 54-55,60-79
+crates/daemon/src/firewall.rs
+  s_eb57c5596473a1::t_203fc4bcc9ba02 270,281-293,297,299-309,311,313-322
+  s_eb57c5596473a1::t_2441630173a488 334
+  s_eb57c5596473a1::t_3f7c091e93108a 1-61,63-77,79-100,117-126,128-134,136-137,139-142,166-190,192-199,201-203,205-212,217,219-223,226-229,231-236,238-239,241-254,256-269,271-280,294-296,298,323-326,328-333,335-338,340-349
+  s_eb57c5596473a1::t_5eedc63fab1a47 143-165,213-216,218,230,255
+  s_eb57c5596473a1::t_edc9dbf8da09c8 101-110,112-116
+  s_eb57c5596473a1::t_94964624dd32a9 62,78,111,127,135,138,191,200,204,224-225,237,240,310,312,327,339,350-357
+crates/cli/src/main.rs
+  s_eb57c5596473a1::t_fe0e57c5be2fd1 7522
+  s_eb57c5596473a1::t_edc9dbf8da09c8 1158-1163,1542-1544,2670-2672,2674-2710,7494,7515-7521,7523-7526
+  s_eb57c5596473a1::t_3992752377a279 2673,7527
+docs/how/build.md
+  s_eb57c5596473a1::t_5688e594a0475a 44-46,58-109
+  s_eb57c5596473a1::t_3ce608e6957d4a 110
+skills/pij/SKILL.md
+  s_eb57c5596473a1::t_edc9dbf8da09c8 80-81
+harness/scripts/install-signing.test.ts
+  s_eb57c5596473a1::t_349bf58e566c40 44-45
+  s_eb57c5596473a1::t_2441630173a488 1-43,46-109
+  s_eb57c5596473a1::t_7a03ee01462fa1 110-114
+harness/scripts/release-build.test.ts
+  s_eb57c5596473a1::t_2441630173a488 95-96
+justfile
+  s_eb57c5596473a1::t_edc9dbf8da09c8 82
+docs/how/pij-federation.md
+  s_eb57c5596473a1::t_5688e594a0475a 160-210,212-215
+  s_eb57c5596473a1::t_5eedc63fab1a47 211
+crates/daemon/Cargo.toml
+  s_eb57c5596473a1::t_edc9dbf8da09c8 58-61
+crates/testkit/tests/build_stamps.rs
+  s_eb57c5596473a1::t_7ae3dfaa70da10 117
+crates/daemon/src/lib.rs
+  s_eb57c5596473a1::t_3f7c091e93108a 27,1495
+  s_eb57c5596473a1::t_8a38e230f5eaa0 1496
+Cargo.lock
+  s_eb57c5596473a1::t_aece5599a1a812 1073-1081,1109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "7ca540d497fed4dd0520783cc8f2e8864870be5c",
+  "prompts": {},
+  "sessions": {
+    "s_eb57c5596473a1": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "f47228a7-0835-4682-9b56-c2058ddf39c5",
+        "model": "auto"
+      },
+      "human_author": "Vaughan Knight <vaughan@vaughanknight.com>"
+    }
+  }
+}
