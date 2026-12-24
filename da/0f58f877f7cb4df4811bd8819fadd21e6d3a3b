@@ -1,0 +1,25 @@
+crates/testkit/fixtures/arch/clean-metadata.json
+  s_eb57c5596473a1::t_6d6c83ac0f00bc 274-276
+  s_eb57c5596473a1::t_e76ec1ebf00d99 273
+crates/testkit/arch-allowlist.toml
+  s_eb57c5596473a1::t_6d6c83ac0f00bc 160-161
+crates/testkit/fixtures/arch/drifted-metadata.json
+  s_eb57c5596473a1::t_6d6c83ac0f00bc 282-284
+  s_eb57c5596473a1::t_26472f14dbc0f3 281
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "da0f58f877f7cb4df4811bd8819fadd21e6d3a3b",
+  "prompts": {},
+  "sessions": {
+    "s_eb57c5596473a1": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "f47228a7-0835-4682-9b56-c2058ddf39c5",
+        "model": "auto"
+      },
+      "human_author": "Vaughan Knight <vaughan@vaughanknight.com>"
+    }
+  }
+}
