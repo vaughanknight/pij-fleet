@@ -1,0 +1,50 @@
+.copilot/extensions/pij/store.test.mjs
+  s_4a9472e0ea8ba9::t_2a5796a34f13d1 123-126
+  s_4a9472e0ea8ba9::t_1252376df7d519 70-87,92,94-96,98-115,117-122
+  s_4a9472e0ea8ba9::t_3001525e825066 88-90,116
+.copilot/extensions/pij/store.mjs
+  s_4a9472e0ea8ba9::t_403ff3bc0af64f 293-294
+  s_4a9472e0ea8ba9::t_62fb64c99976d0 126,135,137-140,142-145,149-165,169-170,174,178,198-219,222-223,225-226,228,232
+  s_4a9472e0ea8ba9::t_ba18144ca9d3b7 289-292
+  s_4a9472e0ea8ba9::t_1d045b8b7e0d19 229
+  s_4a9472e0ea8ba9::t_364b6f36289f16 67
+  s_4a9472e0ea8ba9::t_6938f46ff682f4 64,66,68-96,98-100,103-114,117-118,120,124-125,127-132,141,146-148,166-168,171-173,175,179-181,220-221,227,230,233-249,252-254,257,259,262,264,267-274,283-288,295-296,298-301,304,306-309,313-328,331-332,334-342,345
+  s_4a9472e0ea8ba9::t_b3ab27d1afa782 276-277,279,281
+  s_4a9472e0ea8ba9::t_4df8ec926a0aa6 297
+  s_4a9472e0ea8ba9::t_2a5796a34f13d1 123
+  s_4a9472e0ea8ba9::t_d85d4b259e99be 329-330
+  s_4a9472e0ea8ba9::t_2437af3830f330 189-197
+  s_4a9472e0ea8ba9::t_7c91539dabeb9f 182-188
+  s_4a9472e0ea8ba9::t_c2a5e6a4de1071 303
+  s_4a9472e0ea8ba9::t_af3b8befcb77b2 176-177
+  s_4a9472e0ea8ba9::t_c6b2c34f7355bf 278
+  s_7c4e1fb68df3b1::t_72121102a792e9 97,101-102,136,305,310-312
+.copilot/extensions/pij/extension.test.mjs
+  s_4a9472e0ea8ba9::t_942491256f8c73 979-984
+.copilot/extensions/pij/extension.mjs
+  s_4a9472e0ea8ba9::t_8413500a5acab7 161,164
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "47c7f22ebceda6be8ec8e2ab2a502bf59f7e0934",
+  "prompts": {},
+  "sessions": {
+    "s_4a9472e0ea8ba9": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "9bd97da2-b234-4f64-90da-1c3f178b03df",
+        "model": "auto"
+      },
+      "human_author": "Vaughan Knight <vaughan@vaughanknight.com>"
+    },
+    "s_7c4e1fb68df3b1": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "0dac695f-7ee7-4858-aee7-370cf29ae52f",
+        "model": "claude-opus-5.6"
+      },
+      "human_author": "Vaughan Knight <vaughan@vaughanknight.com>"
+    }
+  }
+}
