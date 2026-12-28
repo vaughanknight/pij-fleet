@@ -1,0 +1,21 @@
+harness/scripts/mass_loss_review_test.py
+  s_2c86b25f5021fb::t_35760f5b416bbc 499-536
+harness/scripts/mass_loss_monitor.py
+  s_2c86b25f5021fb::t_ff47d22b4d7f3e 219,221-236
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "778f0a560afe83ee7537af81c9f4d8dc97f295b9",
+  "prompts": {},
+  "sessions": {
+    "s_2c86b25f5021fb": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "728b2c83-2e7a-44c5-bd89-b15e7a3ddca8",
+        "model": "auto"
+      },
+      "human_author": "Vaughan Knight <vaughan@vaughanknight.com>"
+    }
+  }
+}
