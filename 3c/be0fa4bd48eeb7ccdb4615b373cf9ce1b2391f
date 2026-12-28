@@ -1,0 +1,25 @@
+.copilot/extensions/pij/extension.mjs
+  s_4a9472e0ea8ba9::t_8c84a28611cb86 10
+.copilot/extensions/pij/extension.test.mjs
+  s_4a9472e0ea8ba9::t_e4e64745509599 970,984-987
+.copilot/extensions/pij/store.mjs
+  s_4a9472e0ea8ba9::t_ecc34e3e5ce5be 68,85,174,177-178,181,184-185,193-194
+.copilot/extensions/pij/store.test.mjs
+  s_4a9472e0ea8ba9::t_152de523d64598 82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "3cbe0fa4bd48eeb7ccdb4615b373cf9ce1b2391f",
+  "prompts": {},
+  "sessions": {
+    "s_4a9472e0ea8ba9": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "9bd97da2-b234-4f64-90da-1c3f178b03df",
+        "model": "auto"
+      },
+      "human_author": "Vaughan Knight <vaughan@vaughanknight.com>"
+    }
+  }
+}
