@@ -1,0 +1,56 @@
+harness/scripts/mass_loss_recovery_test.py
+  s_2c86b25f5021fb::t_afbaca654f2adb 301-302,385,388
+  s_2c86b25f5021fb::t_094236c1a6038f 49-50,75-77,86-87,335,346-373
+  s_2c86b25f5021fb::t_87ba56f38d9fd4 21,24,41,78-85,125-128,295,374-384,386-387,389-472
+  s_2c86b25f5021fb::t_b06445d7aed6bc 473
+harness/scripts/mass_loss_live.py
+  s_2c86b25f5021fb::t_df491bfe4808e9 7,45-58,60,68,97-99
+  s_2c86b25f5021fb::t_b60d1a61e43787 69,88-96
+  s_2c86b25f5021fb::t_60fc9d4e413fa0 100
+harness/scripts/mass_loss_live_test.py
+  s_2c86b25f5021fb::t_4692ca48522c23 8,21,49-58
+  s_2c86b25f5021fb::t_bf91d1901f356e 59
+harness/scripts/mass_loss_observer.py
+  s_2c86b25f5021fb::t_7e247bec06c9f1 60,100-102,144,149-152
+  s_2c86b25f5021fb::t_7f0fb85772aad4 147-148
+harness/scripts/mass_loss_outbox.py
+  s_2c86b25f5021fb::t_de372ff933abb4 64-67
+  s_2c86b25f5021fb::t_de110c870f81be 32-33,50
+docs/how/fleet-loss-watcher.md
+  s_2c86b25f5021fb::t_e7bc19c209671d 55-70,75-91,97-99
+harness/scripts/mass_loss_monitor.py
+  s_2c86b25f5021fb::t_043087b07a23e1 179,181
+  s_2c86b25f5021fb::t_6b656b5a56e71a 6,10-12,19,261
+  s_2c86b25f5021fb::t_0eb04800161421 184-190,266-269
+harness/scripts/mass_loss_detector.py
+  s_2c86b25f5021fb::t_73099e63b79d5b 40-41
+harness/scripts/mass_loss_recovery.py
+  s_2c86b25f5021fb::t_cc408875836394 71-72,113-116,163-171,174,182,186-192,202-204,210-211,214-231,489-497,499,549,562-563,570
+  s_2c86b25f5021fb::t_b9d89f51be05ca 430-432
+  s_2c86b25f5021fb::t_43977e59dfec0f 8,10,14-16,37-54,124-125,241,264-265,268-296,330,332-333,342-346,513,529-544,571-573,575-576,582,584-588,590-594,596
+  s_2c86b25f5021fb::t_73ba7fc4793611 266-267,297-307
+  s_2c86b25f5021fb::t_96a63cd26c81be 545
+harness/scripts/mass_loss_watch.py
+  s_2c86b25f5021fb::t_ba8b2b542c53ef 27,36-49,61-62,83,232
+  s_2c86b25f5021fb::t_8d6f36c1899c79 215
+harness/scripts/mass_loss_observer_test.py
+  s_2c86b25f5021fb::t_dedde81c2d558c 21,26,58-65
+  s_2c86b25f5021fb::t_eafd16112d58c4 51-57
+  s_2c86b25f5021fb::t_7ce9ce8c1f01d1 66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "26ad5a6b4cacaf85b77113c066b7dc1c5da930fe",
+  "prompts": {},
+  "sessions": {
+    "s_2c86b25f5021fb": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "728b2c83-2e7a-44c5-bd89-b15e7a3ddca8",
+        "model": "auto"
+      },
+      "human_author": "Vaughan Knight <vaughan@vaughanknight.com>"
+    }
+  }
+}
