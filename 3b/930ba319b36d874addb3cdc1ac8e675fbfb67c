@@ -1,0 +1,70 @@
+harness/scripts/mass_loss_monitor.py
+  s_2c86b25f5021fb::t_19f7b181feeb19 53-70,165-166
+  s_2c86b25f5021fb::t_250ac36be70392 170-171
+  s_2c86b25f5021fb::t_2f142f82bc3c59 79-82,124,130,134-135,207,215,217-218,220,224
+  s_2c86b25f5021fb::t_3930b9560ccf89 128,131,142
+  s_2c86b25f5021fb::t_ad9162af1ae355 20,30-31,110-112,186,188,191,200
+  s_2c86b25f5021fb::t_43a74ed8307aac 195-196,198
+  s_2c86b25f5021fb::t_fd29da72808bac 132-133,167-169,172-173,203-204,211-213,223
+  s_2c86b25f5021fb::t_1c2e0b01a77a74 1,7,17,27,34-52,75-78,83,90,93-109,113-121,123,137-139,143,145-164,174-183,187,189-190,192-194,197,199,201-202,205,208-210,214,216,219,225-231
+  s_2c86b25f5021fb::t_e64ea3fef5f385 184-185
+  s_2c86b25f5021fb::t_54f7785ce51316 221-222
+harness/scripts/mass_loss_review_test.py
+  s_2c86b25f5021fb::t_19f7b181feeb19 411-429
+  s_2c86b25f5021fb::t_fd29da72808bac 185-199
+  s_2c86b25f5021fb::t_54f7785ce51316 52,101,382,389-396
+  s_2c86b25f5021fb::t_43a74ed8307aac 222-231
+  s_2c86b25f5021fb::t_e64ea3fef5f385 141-150
+  s_2c86b25f5021fb::t_2f142f82bc3c59 96-97,200-212
+  s_2c86b25f5021fb::t_2aeebc2702e0d9 368-377
+  s_2c86b25f5021fb::t_e74105fc2f3ef4 1-51,53-95,98-100,102-140,151-184,213-221,232-367,378-381,383-388,397-410
+harness/scripts/mass_loss_outbox_test.py
+  s_2c86b25f5021fb::t_32b1e68a27ffc7 58,74,76-82
+harness/scripts/mass_loss_observer_test.py
+  s_2c86b25f5021fb::t_32b1e68a27ffc7 46,53-54
+harness/scripts/mass-loss-watch.plist.template
+  s_2c86b25f5021fb::t_43a74ed8307aac 17-18
+harness/scripts/mass_loss_observer.py
+  s_2c86b25f5021fb::t_3930b9560ccf89 62-64,88
+  s_2c86b25f5021fb::t_2f142f82bc3c59 8,23,50-51,97,109,124-140,143,145
+  s_2c86b25f5021fb::t_d73b10a66af571 21-22,56-61,65-67,70,87,107,117,123,144
+  s_2c86b25f5021fb::t_ad9162af1ae355 120
+  s_2c86b25f5021fb::t_0ec3053c4d3087 121-122
+harness/scripts/mass_loss_monitor_test.py
+  s_2c86b25f5021fb::t_32b1e68a27ffc7 29,62,72-74
+harness/scripts/mass_loss_outbox.py
+  s_2c86b25f5021fb::t_19f7b181feeb19 6,43-46
+  s_2c86b25f5021fb::t_34155ccbbfc19f 21-22,33-34,39,47,71,75-79,94,97,101-103,110,115-116,120,129,140-141,150
+  s_2c86b25f5021fb::t_ad9162af1ae355 40
+harness/scripts/mass_loss_runner.py
+  s_2c86b25f5021fb::t_19f7b181feeb19 33,36,53
+  s_2c86b25f5021fb::t_831df5af2e0bae 4-5,12-14,17,30,32,41-43,45,48-49,63,68-71
+  s_2c86b25f5021fb::t_32b1e68a27ffc7 15-16
+  s_2c86b25f5021fb::t_2f142f82bc3c59 34
+  s_2c86b25f5021fb::t_ad9162af1ae355 37,64-67
+  s_2c86b25f5021fb::t_0709b895339a2a 46
+  s_2c86b25f5021fb::t_54f7785ce51316 8,31
+harness/scripts/mass_loss_runner_test.py
+  s_2c86b25f5021fb::t_54f7785ce51316 11-13,105-110
+  s_2c86b25f5021fb::t_32b1e68a27ffc7 67,70-72,78-83,93,103
+harness/scripts/mass_loss_watch.py
+  s_2c86b25f5021fb::t_831df5af2e0bae 43-44,50
+  s_2c86b25f5021fb::t_54f7785ce51316 55,57,60-65,67,117,138
+  s_2c86b25f5021fb::t_2f142f82bc3c59 130-131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "3b930ba319b36d874addb3cdc1ac8e675fbfb67c",
+  "prompts": {},
+  "sessions": {
+    "s_2c86b25f5021fb": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "728b2c83-2e7a-44c5-bd89-b15e7a3ddca8",
+        "model": "auto"
+      },
+      "human_author": "Vaughan Knight <vaughan@vaughanknight.com>"
+    }
+  }
+}
