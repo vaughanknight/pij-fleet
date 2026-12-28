@@ -1,0 +1,50 @@
+.copilot/extensions/pij/store.mjs
+  s_e6759e7108c2f8::t_722a1cf5dbe000 2451-2452
+  s_e6759e7108c2f8::t_b48ba4f2a8dcb8 2221
+  s_e6759e7108c2f8::t_a888776e5b1086 1211-1217,2080,2450,2453-2454,2459-2461
+  s_e6759e7108c2f8::t_8978d1423d1921 2072
+  s_e6759e7108c2f8::t_84d0a179b656e0 2081-2083
+  s_e6759e7108c2f8::t_8ab19d76994126 1994-2003,2446,2448-2449,2455-2458,2462
+  s_e6759e7108c2f8::t_45c309ad79aa59 2483-2491
+  s_e6759e7108c2f8::t_a351fecc53097c 2363-2364
+  s_e6759e7108c2f8::t_108f4e1668eddf 1130,1169,1246
+  s_e6759e7108c2f8::t_06c2cbdd67af23 2005-2032,2273-2292,2305
+  s_e6759e7108c2f8::t_37b30048bf083d 2222,2299-2300
+  s_e6759e7108c2f8::t_a3b8c020c534b1 2293-2298,2301-2304
+  s_e6759e7108c2f8::t_73fdba295ca65a 2471
+  s_479e411788281b::t_37e54f209566b3 2004
+.copilot/extensions/pij/store.test.mjs
+  s_e6759e7108c2f8::t_7429d1a5daf8db 693-705
+  s_e6759e7108c2f8::t_5393da149783a6 608-660,863
+  s_e6759e7108c2f8::t_8b50b2ff319c2e 560,572-586,591-595,597-604,607,706-731,733-749,753,6476
+  s_e6759e7108c2f8::t_f0dbf5733db7eb 374,555,589-590,596,605-606,732
+  s_e6759e7108c2f8::t_e03edc49b1080d 775-779,781-801
+  s_e6759e7108c2f8::t_049b328b645241 802-824
+  s_e6759e7108c2f8::t_107ebe8ab1e695 661-692
+  s_e6759e7108c2f8::t_466b5252fea7ee 780
+  s_e6759e7108c2f8::t_4c929424b6ba53 750-752,825-827,6477
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "eaefcbf6364f389de41a4fb3c643d832af95bf2b",
+  "prompts": {},
+  "sessions": {
+    "s_479e411788281b": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "65626b7f-306f-4609-982f-40503e2bcd42",
+        "model": "unknown"
+      },
+      "human_author": "Vaughan Knight <vaughan@vaughanknight.com>"
+    },
+    "s_e6759e7108c2f8": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "c6a81005-36b7-4711-b77c-dd2869742088",
+        "model": "auto"
+      },
+      "human_author": "Vaughan Knight <vaughan@vaughanknight.com>"
+    }
+  }
+}
