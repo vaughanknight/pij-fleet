@@ -1,0 +1,22 @@
+harness/scripts/mass_loss_recovery_test.py
+  s_2c86b25f5021fb::t_912b9dda97e4c3 40-41,86,329-336
+  s_2c86b25f5021fb::t_969e1f15bc0177 337
+harness/scripts/mass_loss_recovery.py
+  s_2c86b25f5021fb::t_7f73b2efebab85 26,110-122,332-333,338,557,562-567,570-571
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "05cb94bc14138ecfa7c8078d4ac4ca33b375dc36",
+  "prompts": {},
+  "sessions": {
+    "s_2c86b25f5021fb": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "728b2c83-2e7a-44c5-bd89-b15e7a3ddca8",
+        "model": "auto"
+      },
+      "human_author": "Vaughan Knight <vaughan@vaughanknight.com>"
+    }
+  }
+}
