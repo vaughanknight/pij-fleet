@@ -1,0 +1,29 @@
+.copilot/extensions/pij/store.test.mjs
+  s_e6759e7108c2f8::t_3b503b9a1c663b 144-151,761,1474-1481,1483-1487,1489
+  s_e6759e7108c2f8::t_aef9a1f7520391 717,728-729,733-760
+  s_e6759e7108c2f8::t_ba327294694708 762-795
+  s_e6759e7108c2f8::t_fb3ee2fc74b0d6 883-884,891-894,897-900,902,904,906
+  s_e6759e7108c2f8::t_db12d9271c7329 856,887
+  s_e6759e7108c2f8::t_e300c6028f03e7 796
+  s_e6759e7108c2f8::t_ba482634fbc4eb 1482
+  s_e6759e7108c2f8::t_d3a62d43455440 1488
+  s_e6759e7108c2f8::t_713d506fa7bd6d 1490-1491
+.copilot/extensions/pij/store.mjs
+  s_e6759e7108c2f8::t_60f64bda3fee44 1030-1037,2377,2382-2393,2504-2522
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "317c7441eb66acec7439d15c8431d7929112de22",
+  "prompts": {},
+  "sessions": {
+    "s_e6759e7108c2f8": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "c6a81005-36b7-4711-b77c-dd2869742088",
+        "model": "auto"
+      },
+      "human_author": "Vaughan Knight <vaughan@vaughanknight.com>"
+    }
+  }
+}
