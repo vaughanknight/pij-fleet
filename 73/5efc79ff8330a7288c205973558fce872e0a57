@@ -1,0 +1,26 @@
+harness/scripts/mass_loss_recovery.py
+  s_2c86b25f5021fb::t_206874363cb17f 121-124
+harness/scripts/mass_loss_recovery_test.py
+  s_2c86b25f5021fb::t_85307ab4a3cea9 551-573
+  s_2c86b25f5021fb::t_6229aeba938c36 398
+harness/scripts/mass_loss_monitor.py
+  s_2c86b25f5021fb::t_d431adfa3d4bba 179-182,188-189
+docs/how/fleet-loss-watcher.md
+  s_2c86b25f5021fb::t_4e8b2436c58835 46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "735efc79ff8330a7288c205973558fce872e0a57",
+  "prompts": {},
+  "sessions": {
+    "s_2c86b25f5021fb": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "728b2c83-2e7a-44c5-bd89-b15e7a3ddca8",
+        "model": "auto"
+      },
+      "human_author": "Vaughan Knight <vaughan@vaughanknight.com>"
+    }
+  }
+}
