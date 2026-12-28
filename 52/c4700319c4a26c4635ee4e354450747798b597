@@ -1,0 +1,176 @@
+crates/daemon/src/background/plugins.rs
+  s_7eb88b9d53b1f9::t_103434683d0c15 299
+  s_7eb88b9d53b1f9::t_4b4605035f85df 1-298,300-430
+crates/store/src/migrate.rs
+  s_7eb88b9d53b1f9::t_8a613d2182e174 34
+crates/store/src/governance.rs
+  s_7eb88b9d53b1f9::t_8a613d2182e174 169,174-179
+crates/store/migrations/0058_project_renames.sql
+  s_7eb88b9d53b1f9::t_8a613d2182e174 16-17,19-20,22-23,25-26,28-29,31-32,34-35,37-38,40-41,43-44,46-47,49-50,52-53,55-56,58-81
+crates/store/tests/governance.rs
+  s_7eb88b9d53b1f9::t_83fc91b700269a 250
+  s_7eb88b9d53b1f9::t_a22bb5ee4bc896 217-225,234-249,252-273,285-310
+  s_7eb88b9d53b1f9::t_da603964ce568f 226-227,229-233,251,274-284
+  s_7eb88b9d53b1f9::t_b62d1b18825cf8 216
+  s_7eb88b9d53b1f9::t_7c62278eac742c 228
+crates/store/src/plugins.rs
+  s_7eb88b9d53b1f9::t_83fc91b700269a 133
+  s_7eb88b9d53b1f9::t_103434683d0c15 131-132
+  s_7eb88b9d53b1f9::t_f957687246cf6b 128-130
+  s_7eb88b9d53b1f9::t_4c20979368943f 134-136
+  s_7eb88b9d53b1f9::t_847b9522e49a88 1-127,137-375
+crates/daemon/src/http/plugins/mod.rs
+  s_7eb88b9d53b1f9::t_103434683d0c15 34,42,50,56-57,61,70,141,143,157,161,169,171,181-182,191-329,339-340
+  s_7eb88b9d53b1f9::t_5c9930e458a156 31-33
+  s_7eb88b9d53b1f9::t_80406b4dbae617 35-37,39-41
+  s_7eb88b9d53b1f9::t_24a4acde2eabdb 43-45,47-49
+  s_7eb88b9d53b1f9::t_7d139f52f4189c 51-55
+  s_7eb88b9d53b1f9::t_9a913168fea523 58-60
+  s_7eb88b9d53b1f9::t_5343afc8e0afc0 62-64,67-69
+  s_7eb88b9d53b1f9::t_939809f08a096b 71-73,138-140
+  s_7eb88b9d53b1f9::t_c91b3de9a2701f 142
+  s_7eb88b9d53b1f9::t_c6f38b01678337 144-146,154-156
+  s_7eb88b9d53b1f9::t_0c33ea5bb0834e 158-160
+  s_7eb88b9d53b1f9::t_8c9253fb3819ff 162-164,166-168
+  s_7eb88b9d53b1f9::t_78485086e031d6 170
+  s_7eb88b9d53b1f9::t_281a44038f7168 172-174,178-180
+  s_7eb88b9d53b1f9::t_f6537dd20b0360 183-185,188-190
+  s_7eb88b9d53b1f9::t_0d95116238ec8a 330-332,336-338
+  s_7eb88b9d53b1f9::t_23a83a5fe47ed4 1-30,38,46,65-66,74-137,147-153,165,175-177,186-187,333-335
+.omp/extensions/pij/core/generation-routing.test.ts
+  s_7eb88b9d53b1f9::t_303451b299c822 344
+.omp/extensions/pij/core/generation-routing.ts
+  s_7eb88b9d53b1f9::t_1f5407d7fbcdc4 38,372
+crates/cli/src/docs.rs
+  s_7eb88b9d53b1f9::t_45bb71d362e855 224,624
+crates/cli/src/governance.rs
+  s_7eb88b9d53b1f9::t_fb6cc2dacf6baa 35
+crates/cli/src/main.rs
+  s_7eb88b9d53b1f9::t_95e08983e33b40 788-793,1649-1656,2522,4961,6112,7385
+crates/cli/tests/fyi_plugins.rs
+  s_7eb88b9d53b1f9::t_09f5242ef1aaf2 1-246
+crates/core/src/cold_wake.rs
+  s_7eb88b9d53b1f9::t_41b56a6541468e 79,83-98,849-852
+crates/core/src/fleet/mod.rs
+  s_7eb88b9d53b1f9::t_06781b839ff7b5 116-128
+crates/core/src/fleet/report.rs
+  s_7eb88b9d53b1f9::t_68992e07365e87 21-22
+crates/core/src/fleet/tests.rs
+  s_7eb88b9d53b1f9::t_227de9e8e6b2fc 121-135
+crates/core/src/ports.rs
+  s_7eb88b9d53b1f9::t_df5672eb5bd917 980-984
+crates/daemon/Cargo.toml
+  s_7eb88b9d53b1f9::t_b739c6332b46c8 22
+crates/daemon/src/background.rs
+  s_7eb88b9d53b1f9::t_df601a9706df07 30-31,358,404,421-432,480-481,545-549,574-579,854-858,929-931,1425-1427,1429,1453-1466,1502-1504
+crates/daemon/src/http/fyi.rs
+  s_7eb88b9d53b1f9::t_a78c22f6957824 208,386-388
+crates/daemon/src/http/mod.rs
+  s_7eb88b9d53b1f9::t_a82e3c5cb361a7 25,268-269,286,347,413,477,741,825
+crates/daemon/src/http/plugins/config.rs
+  s_7eb88b9d53b1f9::t_917bbc6d1ccf44 1-136
+crates/daemon/src/http/plugins/custom.rs
+  s_7eb88b9d53b1f9::t_8dfc69be527790 1-170
+crates/daemon/src/http/plugins/health.rs
+  s_7eb88b9d53b1f9::t_d985df67c1e730 1-137
+crates/daemon/src/http/plugins/tests.rs
+  s_7eb88b9d53b1f9::t_8f95cb30188542 1-114
+crates/daemon/src/http/plugins/watch.rs
+  s_7eb88b9d53b1f9::t_2d4e4f2b61af4d 1-184
+crates/daemon/src/lib.rs
+  s_7eb88b9d53b1f9::t_6368308252ae5b 167,672-679,872-874
+crates/daemon/tests/fyi_http.rs
+  s_7eb88b9d53b1f9::t_64694e0dafaf4f 114-440
+crates/harnesses/src/models.rs
+  s_7eb88b9d53b1f9::t_101c72de8e8268 568-569,684-692
+crates/harnesses/tests/claude_heal_scripts.rs
+  s_7eb88b9d53b1f9::t_79251069e7ad33 260,426-484
+crates/store/migrations/0055_fyi_plugins.sql
+  s_7eb88b9d53b1f9::t_226e95d4690299 1-42
+crates/store/migrations/0056_fyi_plugin_events.sql
+  s_7eb88b9d53b1f9::t_7f3c03a69fe126 1-11
+crates/store/migrations/0057_plugin_lifecycle.sql
+  s_7eb88b9d53b1f9::t_bc95ce73f4074c 1-32
+crates/store/src/background.rs
+  s_7eb88b9d53b1f9::t_1f2ad8b21d924b 53
+crates/store/src/lib.rs
+  s_7eb88b9d53b1f9::t_4ba9300898263b 22
+crates/store/src/orchestration.rs
+  s_7eb88b9d53b1f9::t_b47e036d7742a1 492
+crates/store/src/queue.rs
+  s_7eb88b9d53b1f9::t_fc862a8a89c4ac 34,68,86-93,517,566,617-619,1724,1732,1753-1755,1789-1795
+crates/store/src/registry.rs
+  s_7eb88b9d53b1f9::t_7c40a88dea45c7 112,599
+crates/store/tests/background.rs
+  s_7eb88b9d53b1f9::t_02b997f6f147fa 45-91
+docs/cli/fyi-plugins.md
+  s_7eb88b9d53b1f9::t_4cf8d21011e026 1-154
+docs/difficulties.md
+  s_7eb88b9d53b1f9::t_c3c2cbf7079e7d 9-11
+docs/how/pij-rs-api.md
+  s_7eb88b9d53b1f9::t_7933625fc7bab5 1409,1565
+docs/plans/259-pij-fyi-plugins/assets/backpressure.dd.json
+  s_7eb88b9d53b1f9::t_54cd7c29e21cde 1-11
+docs/plans/259-pij-fyi-plugins/assets/backpressure.dd.md
+  s_7eb88b9d53b1f9::t_1ad8f2104e8b64 1-32
+docs/plans/259-pij-fyi-plugins/plan.dd.json
+  s_7eb88b9d53b1f9::t_99e1de3b93a693 1-16
+docs/plans/259-pij-fyi-plugins/plan.dd.md
+  s_7eb88b9d53b1f9::t_4d3950fcaa477d 1-71
+docs/plans/260-pij-fyi-plugins-events/assets/backpressure.dd.json
+  s_7eb88b9d53b1f9::t_01e734e7cc7d72 1-61
+docs/plans/260-pij-fyi-plugins-events/assets/backpressure.dd.md
+  s_7eb88b9d53b1f9::t_d3857de6e258cd 1-33
+docs/plans/260-pij-fyi-plugins-events/plan.dd.json
+  s_7eb88b9d53b1f9::t_86801be6480b0e 1-15
+docs/plans/260-pij-fyi-plugins-events/plan.dd.md
+  s_7eb88b9d53b1f9::t_8b945e8f890651 1-71
+docs/project/prds/001-pij-community.dd.json
+  s_7eb88b9d53b1f9::t_16a8239d94a094 434-453
+docs/project/prds/001-pij-community.dd.md
+  s_7eb88b9d53b1f9::t_cd6ce57761eaae 98-99
+docs/project/workstreams/001-pij-community.dd.json
+  s_7eb88b9d53b1f9::t_1e2ac981dedcbe 257-275
+docs/project/workstreams/001-pij-community.dd.md
+  s_7eb88b9d53b1f9::t_c5449c60649b34 47-48
+docs/retros/claude-5-6.md
+  s_7eb88b9d53b1f9::t_4abdb9a94c2970 1-7
+docs/retros/pij-fyi-plugins.md
+  s_7eb88b9d53b1f9::t_18574037a4f0bb 1-9
+docs/retros/pij-unexpected-zebra-shared-build.md
+  s_7eb88b9d53b1f9::t_824d35c32fe9ac 1-8
+docs/velocity.md
+  s_7eb88b9d53b1f9::t_9523053e1b8850 8-10
+harness/scripts/claude-statusline-pij.sh
+  s_7eb88b9d53b1f9::t_6acf71ca31fbfd 2,21-41,48-49,52
+harness/scripts/pij-native-verbs.json
+  s_7eb88b9d53b1f9::t_9b757be3070372 12
+harness/scripts/route-inventory.json
+  s_7eb88b9d53b1f9::t_d4a92b84e3a51a 630-635
+harness/scripts/shared-build.sh
+  s_7eb88b9d53b1f9::t_85788b9927ce2a 109-113
+harness/scripts/shared-build.test.ts
+  s_7eb88b9d53b1f9::t_0aa6f03456e1f9 318,865-882
+package-lock.json
+  s_7eb88b9d53b1f9::t_ffd159d2ab7886 1274-1276,1350-1352,1367-1369,1384-1386,1401-1403,1418-1420,1435-1437,1452-1454,1459-1461,1472-1474,1479-1481,1492-1494,1499-1501,1512-1514,1519-1521,1532-1534,1539-1541,1552-1554,1559-1561,1572-1574,1588-1604,1606-1608,1623-1625,1640-1642,2778-2795,3009-3011,3015,3025-3040,3257-3259,3265-3266,3279-3280,3284
+skills/pij/SKILL.md
+  s_7eb88b9d53b1f9::t_0d4cd352f213ec 51
+crates/daemon/src/http/claims.rs
+  s_7eb88b9d53b1f9::t_695d8d56482b2e 53-55,60,100,1068
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "52c4700319c4a26c4635ee4e354450747798b597",
+  "prompts": {},
+  "sessions": {
+    "s_7eb88b9d53b1f9": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "ee9b231d-7d9f-42b4-9a80-47aebea88d81",
+        "model": "auto"
+      },
+      "human_author": "Vaughan Knight <vaughan@vaughanknight.com>"
+    }
+  }
+}
