@@ -1,0 +1,29 @@
+harness/scripts/mass_loss_monitor.py
+  s_2c86b25f5021fb::t_1304a9dccd04dd 268
+docs/how/fleet-loss-watcher.md
+  s_2c86b25f5021fb::t_5a70f098b4892e 76-82
+harness/scripts/mass_loss_recovery.py
+  s_2c86b25f5021fb::t_5a9202226c9291 23-25,51-52,433-434,542-543,547,549-554,564-583,585-586,595,597-598,605,623-624
+harness/scripts/mass_loss_recovery_test.py
+  s_2c86b25f5021fb::t_12c3012a6ac5d8 8,508,520
+  s_2c86b25f5021fb::t_65c4befeb26445 41-42,52-53,58-59,83,105-106,248-249,303,309-310,439
+  s_2c86b25f5021fb::t_2289779cf547b4 354-355,463,470,484-507,509-519,521-538
+harness/scripts/mass_loss_outbox.py
+  s_2c86b25f5021fb::t_83e833d5601e7f 52-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "a0569a1d25928fd603baff91a8e1c566b8aa3e5a",
+  "prompts": {},
+  "sessions": {
+    "s_2c86b25f5021fb": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "728b2c83-2e7a-44c5-bd89-b15e7a3ddca8",
+        "model": "auto"
+      },
+      "human_author": "Vaughan Knight <vaughan@vaughanknight.com>"
+    }
+  }
+}
