@@ -1,0 +1,35 @@
+harness/scripts/mass_loss_recovery_test.py
+  s_2c86b25f5021fb::t_6229aeba938c36 398
+  s_2c86b25f5021fb::t_88a3d65ea3fcc0 578,582-585,588,590-617,620,627-628
+  s_2c86b25f5021fb::t_96206df67001a7 518-543,577
+  s_2c86b25f5021fb::t_85307ab4a3cea9 579-581,586-587,589,618-619,621-626,629
+docs/how/fleet-loss-watcher.md
+  s_2c86b25f5021fb::t_e7d05285ffbd58 41-45,51-53,86
+harness/scripts/mass_loss_runner.py
+  s_2c86b25f5021fb::t_a2f91b7838c831 28
+harness/scripts/mass_loss_monitor.py
+  s_2c86b25f5021fb::t_a0ece1f1cbda74 134,180,183-187
+  s_2c86b25f5021fb::t_d431adfa3d4bba 181,193-194
+harness/scripts/mass_loss_recovery.py
+  s_2c86b25f5021fb::t_cd75964435f5dc 24,42-44,119-123,128,130-131,634-635
+  s_2c86b25f5021fb::t_206874363cb17f 129
+  s_2c86b25f5021fb::t_8c01ffc3994d77 558,636-637
+harness/scripts/mass_loss_observer.py
+  s_2c86b25f5021fb::t_943dcd6ef91de3 24-25,186-187
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "97b324412a38af1220be19f492f83082a847052a",
+  "prompts": {},
+  "sessions": {
+    "s_2c86b25f5021fb": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "728b2c83-2e7a-44c5-bd89-b15e7a3ddca8",
+        "model": "auto"
+      },
+      "human_author": null
+    }
+  }
+}
