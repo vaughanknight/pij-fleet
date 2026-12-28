@@ -1,0 +1,30 @@
+harness/scripts/mass_loss_watch.py
+  s_2c86b25f5021fb::t_cde76f512f4682 113-120
+harness/scripts/mass_loss_runner_test.py
+  s_2c86b25f5021fb::t_fcef9b3f527213 201-234
+harness/scripts/mass_loss_transports.py
+  s_2c86b25f5021fb::t_cde76f512f4682 122
+harness/scripts/mass_loss_runner.py
+  s_2c86b25f5021fb::t_fcef9b3f527213 66-67
+  s_2c86b25f5021fb::t_2235073e00f231 70-74
+harness/scripts/mass_loss_end_to_end_test.py
+  s_2c86b25f5021fb::t_fcef9b3f527213 55-56
+harness/scripts/mass_loss_outbox.py
+  s_2c86b25f5021fb::t_2235073e00f231 96-99,115-126,228-229
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "7930d5b662a2fe90d68fb060efa7352c6a1e3ddd",
+  "prompts": {},
+  "sessions": {
+    "s_2c86b25f5021fb": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "728b2c83-2e7a-44c5-bd89-b15e7a3ddca8",
+        "model": "auto"
+      },
+      "human_author": "Vaughan Knight <vaughan@vaughanknight.com>"
+    }
+  }
+}
